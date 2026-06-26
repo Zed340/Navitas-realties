@@ -19,9 +19,14 @@ window.addEventListener('scroll', () => {
 // ============ MOBILE NAV ============
 const navBurger = document.getElementById('navBurger');
 const navMobile = document.getElementById('navMobile');
+const navClose = document.getElementById('navClose');
 
 navBurger.addEventListener('click', () => {
   navMobile.classList.toggle('open');
+});
+
+navClose.addEventListener('click', () => {
+  navMobile.classList.remove('open');
 });
 
 navMobile.querySelectorAll('a').forEach(link => {

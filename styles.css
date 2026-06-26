@@ -184,6 +184,14 @@ em{font-style:italic;color:var(--gold);font-weight:400;}
 .nav-wa:hover{color:var(--gold);}
 .nav-burger{display:none;flex-direction:column;gap:5px;width:26px;}
 .nav-burger span{height:1.5px;width:100%;background:var(--white);transition:.3s;}
+.nav-close{
+  position:absolute;top:26px;right:26px;
+  background:none;border:none;color:var(--white);
+  padding:8px;cursor:pointer;
+  transition:color .3s var(--ease);
+}
+.nav-close svg{width:28px;height:28px;}
+.nav-close:hover{color:var(--gold);}
 
 .nav-mobile{
   position:fixed;top:0;right:-100%;width:78%;max-width:340px;height:100vh;
@@ -583,6 +591,8 @@ em{font-style:italic;color:var(--gold);font-weight:400;}
   .nav-links{display:none;}
   .nav-wa{display:none;}
   .nav-burger{display:flex;}
+  .hero-eyebrow{display:none;}
+  .hero-content{padding-top:120px;}
 }
 
 /* ============ ANIMATED COUNT-UP HELPERS ============ */
